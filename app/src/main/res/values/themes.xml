@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RemoteDataDemo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/niit_blue</item>
+        <item name="colorSecondary">@color/niit_red</item>
+        <item name="android:statusBarColor">@color/niit_blue_dark</item>
+    </style>
+</resources>
